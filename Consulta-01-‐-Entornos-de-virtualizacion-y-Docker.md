@@ -36,3 +36,10 @@ Aqui detallo los escenarios especificos
 6. Aislamiento y seguridad de Aplicaciones
 
 <img width="800" height="904" alt="image" src="https://github.com/user-attachments/assets/4b04e043-3746-43d3-b17c-e90ff6e51750" />
+
+Referencias:
+https://docs.docker.com/get-started/docker-overview/
+https://www.docker.com/resources/what-container/
+https://www.ibm.com/think/topics/virtualization
+https://www.oracle.com/virtualization/virtualization-explained/
+https://www.sysgo.com/technology/embedded-linux/virtualization
