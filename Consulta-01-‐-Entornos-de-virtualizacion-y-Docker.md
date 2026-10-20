@@ -9,7 +9,7 @@ Es la creacion de una sesion virtual y representa el paso definitivo del hardwar
 
 
 # Pregunta 2. ¿Qué es Docker y para qué sirve?
-Es una plataforma de codigo abierto contenedorizacion (virtualizacion de un sistema operativo) srive para empaquetar una aplicación junto con todo lo que necesita para funcionar (código, librerías, configuraciones y dependencias) utiliza las características de aislamiento del núcleo del sistema operativo (como los namespaces y cgroups en Linux), por lo que no necesita levantar un sistema operativo entero por cada aplicación y sus ventajas son menor consumo de recursos al no duplicar el sistema operativo y tiene portabilidad y tiene un inicio rapido.
+Es una plataforma de codigo abierto contenedorizacion (virtualizacion de un sistema operativo) sirve para empaquetar una aplicación junto con todo lo que necesita para funcionar (código, librerías, configuraciones y dependencias) utiliza las características de aislamiento del núcleo del sistema operativo (como los namespaces y cgroups en Linux), por lo que no necesita levantar un sistema operativo entero por cada aplicación y sus ventajas son menor consumo de recursos al no duplicar el sistema operativo y tiene portabilidad y tiene un inicio rapido.
 
 <img width="400" height="331" alt="image" src="https://github.com/user-attachments/assets/9e49ee8c-a03d-4129-bce2-5195f7538f55" />
 
